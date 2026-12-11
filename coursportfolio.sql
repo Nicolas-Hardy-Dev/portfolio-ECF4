@@ -47,25 +47,6 @@ INSERT INTO `creation` (`id_creation`, `title`, `description`, `created_at`, `pi
 
 -- --------------------------------------------------------
 
---
--- Structure de la table `portfolio_user`
---
-
-DROP TABLE IF EXISTS `portfolio_user`;
-CREATE TABLE IF NOT EXISTS `portfolio_user` (
-  `id_user` int NOT NULL AUTO_INCREMENT,
-  `username` varchar(50) COLLATE utf8mb4_unicode_ci NOT NULL,
-  `password` varchar(255) COLLATE utf8mb4_unicode_ci NOT NULL,
-  PRIMARY KEY (`id_user`),
-  UNIQUE KEY `username` (`username`)
-) ENGINE=InnoDB AUTO_INCREMENT=2 DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
-
---
--- Déchargement des données de la table `portfolio_user`
---
-
-INSERT INTO `portfolio_user` (`id_user`, `username`, `password`) VALUES
-(1, 'NicoH34', '$2y$12$q8kAp45tjJ3NZ3vUTZe.YuGhaGnApAgzNAVyrAYnEtH7k2I41S7YC');
 COMMIT;
 
 /*!40101 SET CHARACTER_SET_CLIENT=@OLD_CHARACTER_SET_CLIENT */;
