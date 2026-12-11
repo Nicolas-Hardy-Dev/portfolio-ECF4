@@ -10,9 +10,9 @@ class DbConnect
     protected $connection;
     protected $request;
 
-    const SERVER = 'localhost';
+    const SERVER = 'db';
     const USER = 'root';
-    const PASSWORD = '';
+    const PASSWORD = 'root';
     const BASE = 'coursportfolio';
 
     public function __construct()

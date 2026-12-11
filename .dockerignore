@@ -1,0 +1,17 @@
+# Historique et config Git : inutiles dans l'image
+.git
+.gitignore
+
+# Documentation
+README.md
+
+# Export SQL : il est monté dans le conteneur MySQL par le docker-compose, pas besoin dans l'image PHP
+coursportfolio.sql
+
+# Fichiers Docker eux-mêmes
+Dockerfile
+compose.yml
+.dockerignore
+
+# Config de l'éditeur
+.vscode

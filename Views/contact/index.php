@@ -41,9 +41,6 @@ $title = "Mon portfolio - Contact";
                 <a href="https://github.com/Nicolas-Hardy-Dev" target="_blank" rel="noopener noreferrer" class="btn btn-outline-dark me-2 mb-2">
                     <i class="fab fa-github me-1"></i>GitHub
                 </a>
-                <a href="#" target="_blank" rel="noopener noreferrer" class="btn btn-outline-primary mb-2">
-                    <i class="fab fa-linkedin me-1"></i>LinkedIn
-                </a>
             </div>
         </div>
     </div>
@@ -75,19 +72,17 @@ $title = "Mon portfolio - Contact";
                         <input type="email" class="form-control" id="email" name="email">
                     </div>
                     <div class="mb-3">
-
-                        <div class="mb-3">
-                            <label for="sujet" class="form-label">Sujet :</label>
-                            <!-- Liste de sujets prédéfinis : les "value" seront contrôlées côté PHP -->
-                            <select class="form-select" id="sujet" name="sujet">
-                                <option value="">-- Choisissez un sujet --</option>
-                                <option value="stage">Proposition de stage</option>
-                                <option value="projet">Projet / collaboration</option>
-                                <option value="question">Question</option>
-                                <option value="autre">Autre</option>
-                            </select>
-                        </div>
+                        <label for="sujet" class="form-label">Sujet :</label>
+                        <!-- Liste de sujets prédéfinis : les "value" seront contrôlées côté PHP -->
+                        <select class="form-select" id="sujet" name="sujet">
+                            <option value="">-- Choisissez un sujet --</option>
+                            <option value="stage">Proposition de stage</option>
+                            <option value="projet">Projet / collaboration</option>
+                            <option value="question">Question</option>
+                            <option value="autre">Autre</option>
+                        </select>
                     </div>
+
                     <div class="mb-3">
                         <label for="message" class="form-label">Message :</label>
                         <textarea class="form-control" id="message" name="message" rows="5"></textarea>
@@ -99,7 +94,5 @@ $title = "Mon portfolio - Contact";
             </div>
         </div>
     </div>
-
-</div>
 
 </div>

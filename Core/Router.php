@@ -8,9 +8,9 @@ class Router
     public function routes()
     {
         //On teste si la superglobale $_GET['controller'] est déclarée et non vide, puis on ajoute le premier index de $_GET dans la variable
-        //$controller, ou par défaut 'home', ainsi que son namespace, plus le mot Controller 
+        //$controller, ou par défaut 'Home', ainsi que son namespace, plus le mot Controller 
         //pour compléter le nom de la classe controller à instancier.
-        $controller = (isset($_GET['controller']) ? ucfirst(array_shift($_GET)) : 'home');
+        $controller = (isset($_GET['controller']) ? ucfirst(array_shift($_GET)) : 'Home');
         $controller = '\\App\\Controllers\\' . $controller . 'Controller';
 
         //On teste si la superglobale $_GET['action'] est déclarée et non vide, puis on ajoute le premier index de $_GET dans la variable
