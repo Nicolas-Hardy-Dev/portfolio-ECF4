@@ -1,0 +1,36 @@
+# Déclaration des services utilisés par l'application
+services:
+  # Service de l'application PHP/Apache
+  web: 
+    # Construit l'image à partir du Dockerfile
+    build: . 
+    # Donne un nom à l'image construite
+    image: nicolash34/portfolio-ecf4
+    # Nom du conteneur (plus lisible que celui généré automatiquement)
+    container_name: app-portfolio-ecf4
+    # Relie le port 80 de la machine au port 80 du conteneur
+    ports:
+      - 80:80
+    # Démarre le service db avant le service web (qui utilise db)
+    depends_on:
+      - db
+
+  # Service de la base de données
+  db:
+    # L'image officielle de MySQL, utilisée telle quelle.
+    image: mysql:8.4
+    # Variables de configuration de MySQL
+    environment:
+      - MYSQL_DATABASE=coursportfolio
+      - MYSQL_ROOT_PASSWORD=root
+
+    # Volumes montés dans le conteneur MySQL
+    volumes:
+      # Volume nommé, permettant de conserver les données même si le conteneur est supprimé
+      - db-data:/var/lib/mysql
+      # Permet de créer les tables nécessaires lors du premier démarrage de MySQL
+      - ./coursportfolio.sql:/docker-entrypoint-initdb.d/coursportfolio.sql
+
+# Déclaration du volume nommé
+volumes:
+  db-data:
