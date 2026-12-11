@@ -41,7 +41,7 @@ $title = "Mon portfolio - Contact";
                 <a href="https://github.com/Nicolas-Hardy-Dev" target="_blank" rel="noopener noreferrer" class="btn btn-outline-dark me-2 mb-2">
                     <i class="fab fa-github me-1"></i>GitHub
                 </a>
-                <a href="À COMPLÉTER (URL LinkedIn)" target="_blank" rel="noopener noreferrer" class="btn btn-outline-primary mb-2">
+                <a href="#" target="_blank" rel="noopener noreferrer" class="btn btn-outline-primary mb-2">
                     <i class="fab fa-linkedin me-1"></i>LinkedIn
                 </a>
             </div>
