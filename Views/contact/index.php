@@ -53,6 +53,14 @@ $title = "Mon portfolio - Contact";
         <div class="card h-100">
             <div class="card-body">
                 <h2 class="card-title h4 mb-3">Formulaire de contact</h2>
+
+                <?php if (!empty($message)) : ?>
+                    <div class="alert alert-success" role="alert"><?= $message ?></div>
+                <?php elseif (!empty($erreur)) : ?>
+                    <div class="alert alert-warning" role="alert"><?= $erreur ?></div>
+                <?php endif; ?>
+
+
                 <form action="#" method="POST">
                     <div class="mb-3">
                         <label for="nom" class="form-label">Nom :</label>
@@ -67,8 +75,18 @@ $title = "Mon portfolio - Contact";
                         <input type="email" class="form-control" id="email" name="email">
                     </div>
                     <div class="mb-3">
-                        <label for="sujet" class="form-label">Sujet :</label>
-                        <input type="text" class="form-control" id="sujet" name="sujet">
+
+                        <div class="mb-3">
+                            <label for="sujet" class="form-label">Sujet :</label>
+                            <!-- Liste de sujets prédéfinis : les "value" seront contrôlées côté PHP -->
+                            <select class="form-select" id="sujet" name="sujet">
+                                <option value="">-- Choisissez un sujet --</option>
+                                <option value="stage">Proposition de stage</option>
+                                <option value="projet">Projet / collaboration</option>
+                                <option value="question">Question</option>
+                                <option value="autre">Autre</option>
+                            </select>
+                        </div>
                     </div>
                     <div class="mb-3">
                         <label for="message" class="form-label">Message :</label>
